@@ -1,0 +1,1 @@
+web: python iris_build.py && gunicorn iris_app:app --bind 0.0.0.0:$PORT --timeout 120
